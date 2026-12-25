@@ -5,5 +5,5 @@ html{
 *,*:before,*:after{
     box-sizing: inherit;
 }
-body{background-color:#ff0000}
-a:link{background-color: #00ff00;}
+body{background-color:#99000040}
+a:link{color: #00ff00;}
