@@ -1,9 +1,0 @@
-html{
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-*,*:before,*:after{
-    box-sizing: inherit;
-}
-body{background-color:#99000040}
-a:link{color: #00ff00;}
